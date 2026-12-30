@@ -3,7 +3,7 @@
   "slug": "off-grid-ai-desktop",
   "repoUrl": "https://github.com/off-grid-ai/OGAD",
   "source": "api",
-  "lastSuccessAt": "2026-12-23T09:40:15.730Z",
+  "lastSuccessAt": "2026-12-30T10:23:23.132Z",
   "partialFailures": [
     {
       "at": "2026-12-01T14:49:01.889Z",
@@ -30,12 +30,12 @@
   "github": {
     "repository": {
       "full_name": "off-grid-ai/OGAD",
-      "stargazers_count": 222,
-      "forks_count": 33,
-      "open_issues_count": 21,
+      "stargazers_count": 230,
+      "forks_count": 35,
+      "open_issues_count": 24,
       "language": "TypeScript",
-      "pushed_at": "2026-12-23T07:30:49Z",
-      "updated_at": "2026-12-23T06:12:28Z",
+      "pushed_at": "2026-12-30T09:10:29Z",
+      "updated_at": "2026-12-29T21:54:12Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -75,7 +75,7 @@
     "latestReleaseAt": "2026-12-21T05:57:30Z",
     "homepage": "getoffgridai.co/pro",
     "sync": {
-      "syncedAt": "2026-12-23T09:40:15.730Z",
+      "syncedAt": "2026-12-30T10:23:23.132Z",
       "source": "api"
     },
     "html": {
